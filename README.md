@@ -21,6 +21,7 @@
 
 | 仓库 | 做了什么 |
 | :--- | :--- |
+| [LyAudio](https://github.com/liangyuR/LyAudio) | 通过局域网把安卓手机当作 Windows 电脑的麦克风，也能用手机收听电脑声音。电脑端支持回声消除和可选的 AI 降噪。[下载](https://github.com/liangyuR/LyAudio/releases/latest) |
 | [Moveit-lab](https://github.com/liangyuR/Moveit-lab) | 用 ROS 2 和 MoveIt 2 规划机械臂轨迹，在 RViz 中查看避障路径。 |
 | [train_yolo](https://github.com/liangyuR/train_yolo) | 给《坦克世界》画面做目标检测，用 YOLO 批量预标注，再到 CVAT 校对。 |
 | [QtTsXlsxConverter](https://github.com/liangyuR/QtTsXlsxConverter) | 把 Qt 的多语言 `.ts` 翻译条目汇总到 Excel，逐项校对。 |
